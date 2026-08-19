@@ -1,0 +1,5 @@
+import { X } from "lucide-react";
+
+export default function TeachingPanel({ topic, onClose }) {
+  return <div className="teaching-backdrop" role="dialog" aria-modal="true" aria-labelledby="teaching-title"><aside className="teaching-panel"><button className="close-button" onClick={onClose} aria-label="Close debrief panel"><X /></button><p className="kicker">Simulation paused · faculty debrief</p><h2 id="teaching-title">{topic.title}</h2><section><span>Ask the group</span><blockquote>{topic.discussionPrompt}</blockquote></section><section><span>What happened?</span><p>{topic.explanation}</p></section><section><span>Physiology</span><div className="physiology-chain">{topic.physiology.map((line) => <p key={line}>{line}</p>)}</div></section><section><span>What would you do next?</span><p>{topic.nextPrompt}</p></section><section className="evidence-card"><span>Authored teaching content</span><p>{topic.evidence[0].title} · {topic.evidence[0].source} · {topic.evidence[0].year}</p><small>Last checked {topic.evidence[0].lastChecked}</small></section><button className="resume-button" onClick={onClose}>Resume simulation</button></aside></div>;
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="title desc">
+  <title id="title">Stylized apical four-chamber ultrasound</title>
+  <desc id="desc">A grayscale teaching illustration with an enlarged right ventricle and compressed left ventricle.</desc>
+  <defs>
+    <radialGradient id="scan" cx="50%" cy="8%" r="88%"><stop stop-color="#d9dedc" stop-opacity=".72"/><stop offset=".3" stop-color="#68716e" stop-opacity=".34"/><stop offset="1" stop-color="#080b0a"/></radialGradient>
+    <filter id="grain"><feTurbulence baseFrequency=".7" numOctaves="3" seed="8" type="fractalNoise"/><feColorMatrix values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 .22 0"/></filter>
+  </defs>
+  <rect width="800" height="450" fill="#050807"/>
+  <path d="M400 18 C275 100 127 310 72 430 H728 C670 306 525 100 400 18Z" fill="url(#scan)" stroke="#7e8985" stroke-opacity=".35"/>
+  <path d="M383 116 C273 117 196 195 214 295 C231 389 359 397 416 310 C457 247 450 130 383 116Z" fill="#080b0a" stroke="#d5d9d7" stroke-width="10" stroke-opacity=".7"/>
+  <path d="M475 135 C433 153 427 238 449 301 C473 367 556 353 589 287 C626 211 551 103 475 135Z" fill="#0b0e0d" stroke="#b8bfbc" stroke-width="8" stroke-opacity=".63"/>
+  <path d="M427 126 C413 187 422 267 445 327" fill="none" stroke="#e4e7e5" stroke-width="10" stroke-opacity=".76"/>
+  <g filter="url(#grain)" opacity=".62"><rect x="70" y="18" width="660" height="412" fill="#fff"/></g>
+  <g fill="#edf2ef" font-family="monospace" font-size="18"><text x="95" y="405">RV</text><text x="570" y="405">LV</text></g>
+</svg>
